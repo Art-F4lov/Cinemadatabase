@@ -21,7 +21,7 @@ public class Filme {
     @NotBlank(message = "O título é Obrigatório")
     private String Titulo;
     @Column(columnDefinition =  "TEXT")
-    private String Descricao; 
+    private String Descricao;
 
     private String urlPoster;
     @NotNull(message = "O gênero é obrigatório!")

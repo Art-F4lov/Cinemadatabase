@@ -23,7 +23,7 @@ public class Assento {
     private String fileira;
 
     @NotNull(message = "É obrigatório escolher um número de assento!")
-    private String numeroFileira;
+    private int numeroFileira;
 
     @ManyToOne
     @JoinColumn(name = "sala_id")
